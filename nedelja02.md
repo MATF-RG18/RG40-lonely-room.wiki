@@ -1,7 +1,7 @@
 Tokom druge nedelje shvaćeno je kako: 
 * nacrtani kvadrat pomerati kroz prostor
-* implementirane su translacije po x i z osi na "w", "a", "s", "d" 
-* napravljen je pod i 3 zida sobe
+* implementirati translacije po x i z osi na pritiske dugmića "w", "a", "s", "d" 
+* napraviti pod i zidove sobe
 
 Trenutno stanje projekta prikazano je na slici ispod i sadrži prikaz kvadrata koji je moguće kretati po prostoriji, tako da ne može da se izađe izvan zida. Takođe, kratak snimak se može pogledati na: [snimak stanja](https://github.com/MATF-RG18/RG40-lonely-room/blob/master/screenshots/nedelja02.mkv)
 
