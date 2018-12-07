@@ -8,7 +8,7 @@ U toku nedelje 3 implementirano je nekoliko stvari:
 **Slika 1.** Trenutno stanje projekta. 
 ![nedelja03](https://github.com/MATF-RG18/RG40-lonely-room/blob/master/screenshots/nedelja03.png)
 
-Takođe, video se može pogledati na: [https://github.com/MATF-RG18/RG40-lonely-room/blob/master/screenshots/nedelja03.mkv](nedelja03)
+Takođe, video se može pogledati na: https://github.com/MATF-RG18/RG40-lonely-room/blob/master/screenshots/nedelja03.mkv
 
 Plan za sledeću nedelju: 
 * dorađivanje pozicioniranja kursora miša na ekranu
