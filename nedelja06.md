@@ -1,4 +1,4 @@
-Tokom nedelje 6 dodata su slova na zidu, kao i kolozija kuglice sa njima.
+Tokom nedelje 6 dodata su slova na zidu, kao i kolizija kuglice sa njima.
 Dodata je tekstura kamina koja se iscrtava kada kuglica pogodi u kamin.
 Kod je iskomentarisan, sređeno je svetlo i osmišljen događaj koji se dogodi kada se oboje oba slova u sobi. 
 Rotirajući (na taster "G") identifikator boje kuglice je postavljen na plafon, kao "futuristički" zamišljen luster.
